@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+
+#main{
+   width: 100%;
+   height: 100%;
+   background-color: rgb(2, 2, 2);
+   display: grid;
+   grid-template-columns:0.5fr 300px;
+   grid-template-rows: 1fr 0.5;
+   grid-gap: 10px;
+   padding: 20px;
+   grid-template-areas: "airpord1 Arcane Arcane"
+                        "airpord1 hard music"
+                       
+   ;
+}
+
+#airpord1{
+    background-color: rgb(223, 235, 0);
+grid-area: airpord1;
+text-align: center;
+border-radius: 30PX;
+box-shadow: 5px 5px 10px rgb(232, 97, 0);
+background-image: url(https://i.pinimg.com/736x/f3/b5/ef/f3b5ef10f2185806312a21bc3a6dfdb9.jpg);
+background-size: cover;
+background-position: center;
+margin-left: -12px;
+}
+
+#Arcane{
+    background-color: rgb(226, 188, 188);
+grid-area: Arcane;
+padding: 30px;
+background-image: url(https://i.pinimg.com/736x/46/12/94/4612942eeb32c8cd8f7d6a3fac09d531.jpg );
+background-size: cover;
+background-position: center;
+border-radius: 30px;
+box-shadow: 10px 10px 30px rgb(156, 156, 156);
+
+}
+
+
+
+
+#hard{
+    background-color: rgb(0, 0, 0);
+grid-area: hard;
+width: 100%;
+height: 100%;
+position: relative;
+    border-radius: 40px;
+    box-shadow: 2px 3px 10px rgb(255, 255, 255);
+    overflow: hidden;
+
+}
+
+#hard video{
+    width:100%;
+    height: 100%;
+    object-fit:cover;
+    position: absolute;
+
+}
+
+
+#music{
+    background-color: rgb(0, 0, 0);
+grid-area: music;
+width: 100%;
+height: 100%;
+position: relative;
+    border-radius: 40px;
+    box-shadow: 2px 3px 10px rgb(158, 158, 158);
+overflow: hidden;
+
+}
+
+#music video{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+     object-fit:cover;
+}
